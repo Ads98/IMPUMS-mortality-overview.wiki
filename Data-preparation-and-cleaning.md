@@ -45,7 +45,7 @@ Ethnicity is provided in the 'RACEA' column of IMPUMS. Due to high collinearity 
  
 
 #Smoking
-Smoking status is provided under 'SMOKESTATUS2'. Missing values are encoded as na and we furtehr strify smokers into 3 groups
+Smoking status is provided under 'SMOKESTATUS2'. Missing values are encoded as na and we further stratify smokers into 3 groups
 1. Never
 2. Former 
 3. Current
@@ -57,6 +57,6 @@ This is provided by the r_impute function in the feature subset selection notebo
 Ideally in the future we would like to perform multiple imputation for at least 5 iterations. This can be acavid by simply adjusting the M value, for the number of imputations, in the mice function. Figure 1 provides a propose framework for multiple imputation and subsequent analysis of the IPUMS data.
 
 
-![image](https://github.com/user-attachments/assets/c47db7ef-7be7-499c-b4bc-7a502a11bff3)
+![image](https://github.com/user-attachments/assets/83f9d8fb-7955-4d33-bd67-8e0c9acf8c10)
 Figure 1: Conceptual overview of multiple imputation framework
 
