@@ -3,6 +3,7 @@ By default all data is stored in a parquet. Codework books will automatically co
 ## Coding of IMPUMS variables 
 Initial data ingestion and cleaning takes place in IPUMS cleaning and censoring workbook under the analysis subsection (<hyperlink here>).
 More information on each individual data item can be found on the IPUMS portal: https://variable-search.ipums.org/#/
+All continuous variables are stored in a float format whilst categorical data is One hot encoded 
 
 ## Mortailty status
 The key outcome of interest was time to event for all-accuse mortality. Mortality status is given by the column MORTSTAT, whilst the time to event column is given by MORTDODY, which provides the year of death or censoring date. 
