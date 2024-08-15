@@ -4,7 +4,7 @@ By default all data is stored in a parquet. Codework books will automatically co
 Initial data ingestion and cleaning takes place in IPUMS cleaning and censoring workbook under the analysis subsection (<hyperlink here>).
 More information on each individual data item can be found on the IPUMS portal: https://variable-search.ipums.org/#/
 
-### Mortailty status
+## Mortailty status
 The key outcome of interest was time to event for all-accuse mortality. Mortality status is given by the column MORTSTAT, whilst the time to event column is given by MORTDODY, which provides the year of death or censoring date. 
 
 Due to changes in how morality status was obtained all individuals are right censored after 2014.
@@ -20,12 +20,12 @@ A dictionary of key variable of interest along with the exited range and missing
 Encoding of missing values can be found in the cleaning and censoring workbook.
 
 ## Dichotomizing key variables
-# Income
+### Income
 Income, given by INCIMP1, is categorized into distinct groups based on predefined income range. However, these values must first be adjusted for inflation to ensure a fair comparison across different recruitment periods. Based on IMPUMS guidelines all income values are adjusted based on the CPI for 2009 provided in the initial dataset. 
 
 cleaning and censoring provides a customized UDF function to adjust each income bracket and reallocate individual into the appropriate group based on the adjusted vale ('Adjusted income')
 
-# Education
+### Education
 Due to high collinearity and missing values education is further Dichotomized into broader categories to capture more induvial. These are defined as
 1. School leaver
 2. Elementary 
@@ -34,7 +34,7 @@ Due to high collinearity and missing values education is further Dichotomized in
 5. bachelor degree
 6. Post graduate degree
 
-# Ethnicity
+### Ethnicity
 Ethnicity is provided in the 'RACEA' column of IMPUMS. Due to high collinearity between various encodings we Dichotomies ethnicity into 6 broad categories 
 1. white
 2. black
@@ -44,7 +44,7 @@ Ethnicity is provided in the 'RACEA' column of IMPUMS. Due to high collinearity 
 6. alaskan/native
  
 
-# Smoking
+### Smoking
 Smoking status is provided under 'SMOKESTATUS2'. Missing values are encoded as na and we further stratify smokers into 3 groups
 1. Never
 2. Former 
