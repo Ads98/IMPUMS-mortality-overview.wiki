@@ -9,6 +9,6 @@ AGE,  SEX, Alcohol consumption, family size, health insurance status, average da
 We measured the hazard ratio for each exposure on a continuous scale using spline model with 3 degrees of freedom. Analysis was conducted in R using the rcs package. 
 
 ## Partial dependance
-We measured the the impact of each exposure on mortality rates using partial deplane plots. The probability of motility was estimated using a light GB<M model and plotted against the exposure of interest on a continuous scale.  
+We measured the the impact of each exposure on mortality rates using partial dependance plots. The probability of motility was estimated using a light GBM model and plotted against the exposure of interest on a continuous scale.  
 
 Example code is provided in the feature selection subset work book (<insert hyperlink>)
