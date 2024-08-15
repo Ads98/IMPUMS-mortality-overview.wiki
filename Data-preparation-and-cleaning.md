@@ -57,5 +57,6 @@ This is provided by the r_impute function in the feature subset selection notebo
 Ideally in the future we would like to perform multiple imputation for at least 5 iterations. This can be acavid by simply adjusting the M value, for the number of imputations, in the mice function. Figure 1 provides a propose framework for multiple imputation and subsequent analysis of the IPUMS data.
 
 
-![image](https://github.com/user-attachments/assets/8da4ad32-aa8f-41d5-845a-5eacbf665324)
+![image](https://github.com/user-attachments/assets/c47db7ef-7be7-499c-b4bc-7a502a11bff3)
+Figure 1: Conceptual overview of multiple imputation framework
 
