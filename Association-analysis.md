@@ -11,4 +11,4 @@ We measured the hazard ratio for each exposure on a continuous scale using splin
 ## Partial dependance
 We measured the the impact of each exposure on mortality rates using partial dependance plots. The probability of motility was estimated using a light GBM model and plotted against the exposure of interest on a continuous scale.  
 
-Example code is provided in the feature selection subset work book (<insert hyperlink>)
+Example code is provided in the IPUMS mortality analysis and forecast work book (/SwissRe/sri_data_source_ipums/analysis/)
