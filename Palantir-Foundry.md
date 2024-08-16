@@ -12,4 +12,8 @@ Code workbooks provide an intuitive graphical user interface allowing for rapid 
 As a result of the large size of the dataset I suggested using a high memory environment provided within each code workbook. Further details on how to configure your environment can be found at https://www.palantir.com/docs/foundry/code-workbook/environment-overview/.
 
 A list of required R and Python packages is provided under equiremnts.txt within this repository. 
+ 
+The relevant cod workbooks can be found in:
+/SwissRe/sri_data_source_ipums/analysis/
+
 
