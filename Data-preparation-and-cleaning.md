@@ -1,7 +1,8 @@
 By default all data is stored in a parquet. Codework books will automatically convert this into a Pysaprk or pandas data frame for python analysis and an R data frame for R. Due to memory constraints impose by foundry all initial analysis is conducted in using Pysaprk. 
 
 ## Coding of IMPUMS variables 
-Initial data ingestion and cleaning takes place in IPUMS cleaning and censoring workbook under the analysis subsection (<hyperlink here>).
+Initial data ingestion and cleaning takes place in IIPUMS mortality analysis and forecasting under the analysis subsection (/SwissRe/sri_data_source_ipums/analysis/IPUMS mortality analysis and forecast).
+
 More information on each individual data item can be found on the IPUMS portal: https://variable-search.ipums.org/#/
 All continuous variables are stored in a float format whilst categorical data is One hot encoded 
 
